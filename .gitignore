@@ -1,0 +1,14 @@
+# Xcode & XcodeGen generated artifacts
+*.xcodeproj/
+!*.xcodeproj/xcshareddata/
+xcuserdata/
+DerivedData/
+build/
+.build/
+GlassFlow/Info.plist
+
+# macOS & Editor clutter
+.DS_Store
+*.swp
+*~
+.swiftpm/
